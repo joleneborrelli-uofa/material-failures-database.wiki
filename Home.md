@@ -4,7 +4,7 @@
 * [Application Design and Function](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Application-Design-and-Function)
 * [Application Flow](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Application-Flow)
 * [React Router](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/React-Router)
-* [Logging In](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Logging-in)
+* [Logging In](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Logging-In)
 * Controlling Visibility of Pages
 
 ### API 
