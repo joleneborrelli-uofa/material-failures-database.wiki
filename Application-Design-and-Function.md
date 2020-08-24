@@ -1,5 +1,5 @@
 ### What is the application designed for?
-The application is designed to serve as an interactive visual taxonomy of material failure. The information contained therein is intended to advance the field of materials engineering by providing rich data on failure and degradation in a variety of materials, environments and situations. 
+The application is designed to serve as an interactive visual taxonomy of material failure. It is intended to advance the field of materials engineering by providing rich data on failure and degradation in a variety of materials, environments and situations. 
 
 ### Who are the target users of the application?
 The target users are engineering students, industrial designers, academics, professionals and the public. 
