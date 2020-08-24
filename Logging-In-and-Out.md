@@ -1,5 +1,5 @@
 ### How to log in
-Logging into the application is completed on the login page displayed by `Login.component.js`. The login page can be reached manually by the `/login` route in the browser search bar or by clicking the `Log In` button on the homepage. The login page handles the authorization of the user and eventual access to the settings page if authorization is successful.
+The login page displays username and password inputs and is used to gain authorization to access the settings page by `Login.component.js`. The login page can be reached manually by the `/login` route in the browser search bar or by clicking the `Log In` button on the homepage. The login page handles the authorization of the user and eventual access to the settings page if authorization is successful.
 
 ### Authorization
 The  authorization is completed in `Login.component`. Authorization is handled by `auth.js` which is updated by sending the username and password entered by the user to the `api/login` endpoint. The username and password are only sent to the endpoint if both the username and password inputs have values entered. Otherwise, an error message will be displayed to the user.
