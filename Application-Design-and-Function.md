@@ -5,8 +5,7 @@ The application is designed to serve as an interactive visual taxonomy of materi
 The target users are engineering students, industrial designers, academics, professionals and the public. 
 
 ### What is the goal of the application?
-The application aims to develop the foundational knowledge of its users in the classification of damage and interpretation of failure. One outcome is to generate critical thinking around failure. It is anticipated that, in the long-term, users will gain a better understanding of how certain materials fail and the insight to design against it, thus preventing waste. 
-
+The application aims to develop the foundational knowledge of its users in the classification of damage and interpretation of failure. One outcome is to generate critical thinking around failure. It is anticipated that, in the long-term, users will gain a better understanding of how certain materials fail and the insight to design against it. 
 ### How is the goal of the application achieved?
 The user interacts with objects in the database through a record or case study mode. 
 
