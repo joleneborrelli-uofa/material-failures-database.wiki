@@ -1,5 +1,16 @@
 # Table of Contents
 
+### General
+* Application Design and Function
+* Application Flow
+* React Router
+* Password Change
+* Controlling Visibility of Pages
+
+### API 
+* Endpoints and Responses
+* Database Functions and Responses
+
 ### Images
 
 * [Image Processing](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Image-Processing)
