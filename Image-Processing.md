@@ -1,42 +1,48 @@
-The images are processed using a script written by Peter Binkely at the DSC in the Cameron Library. His communications are the following:
+# Introduction
+The materials failure database is designed to be visually oriented and therefore aims to present images of failure in the highest definition possible. To accomplish this, images are processed to support zooming so that the user can zoom in and out of an image without losing image quality. To generate zoomable images, tiled sections of an image are created at different resolutions. When loaded into a viewing application that supports zoomable images, the tiled sections are 'stitched' together as the user pans over the image and zooms in or out. 
 
-> Jolene, having gathered my thoughts and experimented a bit, I think the best solution for getting your images served as static IIIF from Github is to manage them as part of a Wax Jekyll site. (I think we talked a bit about this approach last time we spoke). Here are step-by-step instructions for a bare-bones site, which will consist of just the IIIF derivatives needed to allow manifest-based access to the images. It's a lot of steps to set up but once that's done it's not complicated to generate and regenerate the site, and it saves you from having to think about the IIIF level at all.
+The viewer used in the application is the [Mirador](https://github.com/ProjectMirador/mirador) viewer. The Mirador GitHub page contains a wiki with valuable information about set up, troubleshooting and stylizing. Other viewers have been experimented with, such as the [Universal Viewer](https://universalviewer.io/). However, Mirador was ultimately selected due to its lack of bugginess and superior features.
 
-The step-by-step instructions that follow are to generate the images so that they are zoomable i.e. they can be used in a viewing application that supports zooming in on the image. This is accomplished by making tiled sections of the images at different resolutions. They are 'stitched' together as the user pans over the image and zooms in or out. The viewer that is being used in the application at the time of writing this issue is the [Mirador](https://github.com/ProjectMirador/mirador) viewer. The wiki on their GitHub page contains valuable information about set up. Previous viewers that have been experimented with were [Universal Viewer](https://universalviewer.io/), however due to bugginess Mirador was ultimately selected.
+The images are delivered to the Mirador viewer using the International Image Interoperability Framework (IIIF). To read more about the IIIF and how it's standards are used in this application, please visit the [IIIF Standards and Use wiki page](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/IIIF-Standards-and-Use).
 
-### Step-By-Step Instructions
-1. Install Ruby and Bundler, needed for the Jekyll-based Wax project: https://jekyllrb.com/docs/installation/
+# Processing
+Images are processed using a script written by [Peter Binkley](https://github.com/pbinkley) at the [Digital Scholarship Centre](https://library.ualberta.ca/locations/dsc) in the Cameron Library at the University of Alberta. Note that for images to be processed, they must be 4096px in width or height and smaller.
 
-2. Create a github repo which will provide the public service of the IIIF derivatives. I've tested with https://github.com/pbinkley/test-wax-without-wax/ , so the repo is called test-wax-without-wax and services from https://pbinkley.github.io/test-wax-without-wax/ . Clone it to your workstation.
+1. Install Ruby and Bundler, needed for the Jekyll-based Wax project: https://jekyllrb.com/docs/installation/.
 
-3. Download the zip of the minicomp/wax project from https://codeload.github.com/minicomp/wax/zip/master
+2. Download the zip of the minicomp/wax project from https://codeload.github.com/minicomp/wax/zip/master.
 
-4. Unzip it - it will create a directory called 'wax-master'
+3. Unzip it - it will create a directory called `wax-master`.
 
-5. Within that directory run 'bundle install' to install the Ruby dependencies
+4. Navigate to https://github.com/pbinkley/postwax and follow the instructions under "Installation and use".
 
-6. Delete the sample content: _data/*.csv , _data/raw_images/qatar , and img/derivatives
+5. Within the `wax-master` directory, run `bundle install` to install the Ruby dependencies.
 
-7. We will create a new collection newcoll (or whatever you like): edit _config.yml, at line 67 change qatar to newcoll; at line 71 change qatar.csv to newcoll.csv; and at line 73 change 'raw_images/qatar' to 'raw_images/newcoll'.
+6. Delete the sample content: `_data/*.csv`, `_data/raw_images/qatar`, and `img/derivatives`
 
-8. Also in _config.yml, update the url and baseurl fields (this is what will be used for paths in the manifests): at lines 23-24, change url value to 'https://<youruser>.github.io'and baseurl value to '/test-wax-without-wax'  (no final slash on either value)
+7. Create a new collection. In this example, the collection will be called `newcoll`. 
+* Edit the `_config.yml` file:
+   * At line 67, change `qatar` to the name of the new collection, `newcoll`. 
+   * At lines 23-24, update the url and baseurl fields to the location where the images will be served from, with no final slash. 
+* At line 71 change, `qatar.csv` to `newcoll.csv`. 
+* At line 73 change, `raw_images/qatar` to `raw_images/newcoll.csv`.
 
-9. Put new images in _data/raw_images/newcoll - no subdirectories - each image must have a unique name, which will be its id
+8. Put images to be processed in `_data/raw_images/newcoll`. The images must each have a unique name that will serve as its id. If the images are put in subdirectories, the subdirectories must each have a unique name that will serve as its id. For images to remain in order, the naming scheme must be alphabetical or numerical ascending. Numerical names must be used with caution as 10.jpg will come before 1.jpg. 
 
-10. Create a csv file _data/newcoll.csv, containing image metadata. It will work with just a single column, headed 'pid', and containing the image file name without extension.
-That's the setup; here's the process of generating the IIIF derivatives and hosting them on Github:
+9. Create a csv file `_data/newcoll.csv`. This file will contain image metadata. The most basic csv file will contain a single column called `pid` which will have the names of the images to be processed without their file extensions or the names of the subdirectories. Other column names include `label` which will name the image collections.
 
-11. In the main directory run 'bundle exec rake wax:derivatives:iiif newcoll': this will create the IIIF derivatives (image tiles and json files, including manifests), in img/derivatives/newcoll . It will also modify newcoll.csv, adding extra fields to track the derivatives.
+10. Open a command line interface and navigate to the `wax-master` main directory. Run `bundle exec rake wax:derivatives:iiif newcoll`. This will create the IIIF derivatives (image tiles and json files, including manifests), in `img/derivatives/newcoll`. It will also modify `newcoll.csv`, adding extra fields to track the derivatives.
 
-12. Generate the final content by running 'bundle exec jekyll build' (this step inserts the path values in the json derivatives, and writes the whole site in the _site directory)
+11. Generate the final content by running `bundle exec jekyll build` (this step inserts the path values in the json derivatives, and writes the whole site in the _site directory).
 
-13. Copy the directory '_site/img' into the root of the service repo (test-wax-without-wax) - commit and push it
+12. Run `bundle exec rake postwax:level0_workarounds`.
 
-14. Modify the settings for the service repo on Github to enable a Github Page using the master branch as the publishing source: https://help.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site 
+13. Copy the directory '_site/img' into the directory that the images will be served from.
 
-15. Once Github processes the change, you can access the manifest at https://pbinkley.github.io/test-wax-without-wax/img/derivatives/iiif/testimg1/manifest.json , and view it in Universal Viewer: http://universalviewer.io/uv.html?manifest=https://pbinkley.github.io/test-wax-without-wax/img/derivatives/iiif/testimg1/manifest.json
+14. When more images are to be added, put them in `_data/raw_images/newcoll` and add rows for them to `_data/newcoll.csv`. Rerun steps 10 to 11. If an image needs to be changed, it's best to delete the entire `img/derivatives` directory and let wax regenerate all new files.
 
-16. When you want to add more images, just put them in _data/raw_images/newcoll and add rows for them to _data/newcoll.csv, and rerun the steps above from 'bundle exec rake ...' on. If you need to change an image, it's best to delete the delete the whole img/derivatives directory and let wax regenerate everything.
+### Correspondence
+The chain of correspondence which led to the development of this script can be found [here](https://github.com/joleneborrelli-uofa/material-failures-database/issues/78).
 
-> If you want to you could go as far as configuring the whole wax site and not just the IIIF derivatives. Then each image would have its own page, you could navigate using metadata, etc. (e.g. https://ericayhayes.github.io/audubon/ ) The Wax documentation is here: https://minicomp.github.io/wiki/wax/ . It probably wouldn't be hard to incorporate your js into the site, if you wanted to implement it that way. Wax uses Jekyll, and you would just have to learn how to configure content in Jekyll. You could also incorporate more metadata and get it mapped into the manifest. 
+
 
