@@ -17,9 +17,9 @@ The selector is one of `record` or `case-study`. The id is the `object_id`. The 
 ####  /settings
 
 
-The `/settings` path navigates to `Settings.component.js`. As it is a protected route, the user must be authorized to access it. Authorization is stored in `auth.js`. 
+The `/settings` path navigates to `Settings.component.js`. As it is a protected route, the user must be authorized to access it. To learn more about authorization, see [Authorization](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Logging-In-and-Out#authorization) .
 
 #### /login
 
-The `/login` path navigates to `Login.component.js`. The login page displays username and password inputs and is used to gain authorization to access the settings page.
+The `/login` path navigates to `Login.component.js`. To learn more about logging in, see [How to Login](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Logging-In-and-Out#how-to-log-in).
 
