@@ -1,7 +1,7 @@
 # Table of Contents
 
 ### General
-* Application Design and Function
+* [Application Design and Function](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Application-Design-and-Function)
 * Application Flow
 * React Router
 * Password Change
