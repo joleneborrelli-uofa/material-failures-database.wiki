@@ -21,5 +21,5 @@ The `/settings` path navigates to `Settings.component.js`. As it is a protected 
 
 #### /login
 
-The `/login` page navigates to `Login.component.js`. The login page displays username and password inputs and is used to gain authorization to access the settings page.
+The `/login` path navigates to `Login.component.js`. The login page displays username and password inputs and is used to gain authorization to access the settings page.
 
