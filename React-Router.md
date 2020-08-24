@@ -1,5 +1,7 @@
+### Introduction
 The React router provides a way to navigate pages in the application while maintaining navigation history. The entry point of the router is accessed in `client/src/index.js`.
 
+### Router paths
 The following router paths are described in `Router.component.js`:
 
 * `/`
