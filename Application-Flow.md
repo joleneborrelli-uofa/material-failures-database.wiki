@@ -27,9 +27,9 @@ The object, material, processing, environment and use modules only appear if the
 ## Case study component
 The case study component is stateful and produces a static page that has various modules including:
 * Landing page
-* Photographic Evidence page
-* Background Evidence page
-* Case Study page
+* Photographic evidence page
+* Background evidence page
+* Case study page
 
 The case study component tracks the visibility of each of the modules through the state's `currentPage` variable given whether the `Next` or `Previous` button was clicked. 
 
@@ -40,7 +40,7 @@ The landing page displays information about the case study such as the name of t
 The photographic evidence page displays images collected from the failure site in a Mirador viewer. The viewer is only visible if the photographic evidence page is the current page and a manifest is associated with the case study at the given object id. By clicking the next button, the photographic evidence page visibility is turned off with css and the visibility of the background evidence page is turned on.
 
 ### Background evidence page
-The background evidence page displays images that provide background information to the failure in a Mirador viewer and selected record data. The viewer is only visible if the background evidence page is the current page and a manifest is associated with the case study at the given object id. The record data to be displayed is controlled in the `field_visibility` table of the database. 
+The background evidence page displays images that provide background information for the failure in a Mirador viewer and selected record data. The viewer is only visible if the background evidence page is the current page and a manifest is associated with the case study at the given object id. The record data to be displayed is controlled in the `field_visibility` table of the database. 
 
 ### Case study page
 The case study page displays prompts in object, material, processing, environment and use modules. The prompt visibility is controlled in the `prompt_visibility` table of the database. 
@@ -49,7 +49,7 @@ The case study page displays prompts in object, material, processing, environmen
 Generic prompts are contained in the `caseStudy.constants.js` file and can be overwritten. To overwrite a generic prompt, find the key in the `prompt` object of the `caseStudy.constants.js` file. Enter this key in the database's `overwrite_prompt` table associated with the module. For example, to overwrite the `ambient` prompt in the environment module, enter `ambient` in the `environment_overwrite_prompt` table's `overwrite_prompt_key` field for the given object id. The `overwrite_prompt_value` will be the prompt that overwrites the generic one.
 
 #### Additional prompts
-Additional prompts can be added by using the database's `additional_prompt` table associated with each module. For example, to add an additional prompt in the environment module, enter a prompt in the `environment_additional_prompt` table's `additional_prompt` field for the given object id. The `additional_prompt` value will be added to the end of the module with its own text box.
+Additional prompts can be added by using the database's `additional_prompt` table associated with the module. For example, to add an additional prompt in the environment module, enter a prompt in the `environment_additional_prompt` table's `additional_prompt` field for the given object id. The `additional_prompt` value will be added to the end of the module with its own text box.
 
 #### Prompt types
 The case study page has a variety of prompt types including:
