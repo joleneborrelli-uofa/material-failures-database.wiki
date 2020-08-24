@@ -2,7 +2,7 @@
 
 ### General
 * [Application Design and Function](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Application-Design-and-Function)
-* Application Flow
+* [Application Flow](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Application-Flow)
 * React Router
 * Password Change
 * Controlling Visibility of Pages
