@@ -4,9 +4,9 @@
 * [Application Design and Function](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Application-Design-and-Function)
 * [Application Flow](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Application-Flow)
 * [React Router](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/React-Router)
-* [Logging In](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Logging-In)
+* [Logging In and Out](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Logging-In-and-Out)
 * [Password Encryption and Setting](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Password-Encryption-and-Setting)
-* Controlling Visibility of Pages
+* [Controlling Visibility of Records and Case-Studies](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Controlling-Visibility-of-Records-and-Case-Studies)
 
 ### API 
 * Endpoints and Responses
