@@ -5,6 +5,7 @@
 * [Application Flow](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Application-Flow)
 * [React Router](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/React-Router)
 * [Logging In](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Logging-In)
+* [Password Encryption and Setting](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Password-Encryption-and-Setting)
 * Controlling Visibility of Pages
 
 ### API 
