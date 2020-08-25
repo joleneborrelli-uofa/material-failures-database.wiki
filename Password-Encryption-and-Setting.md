@@ -1,5 +1,5 @@
 ### How passwords are encrypted
-Passwords in this application are hashed and encoded with a SHA256 base64 hash using  the [crypto](https://nodejs.org/en/knowledge/cryptography/how-to-use-crypto-module/) module provided by Node.js. 
+Passwords are hashed and encoded with a SHA256 base64 hash using  the [crypto](https://nodejs.org/en/knowledge/cryptography/how-to-use-crypto-module/) module provided by Node.js. 
 
 ### How to set a username and password
 1. Choose a username and password
