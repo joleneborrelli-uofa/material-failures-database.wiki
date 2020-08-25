@@ -9,7 +9,7 @@
 * [Controlling Visibility of Records and Case Studies](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Controlling-Visibility-of-Records-and-Case-Studies)
 
 ### API 
-* Endpoints and Responses
+* [Endpoint Responses](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Endpoint-Responses)
 * Database Functions and Responses
 
 ### Images
