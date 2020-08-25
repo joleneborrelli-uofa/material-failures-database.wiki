@@ -31,13 +31,13 @@ The case study component is stateful and produces a static page that has various
 * Background evidence page
 * Case study page
 
-The case study component tracks the visibility of each of the modules through the state's `currentPage` variable, depending on whether the `Next` or `Previous` button was clicked. 
+The case study component tracks the visibility of each of the modules through the state's `currentPage` variable, depending on whether the `Next` or `Previous` button was clicked. The visibility of each page is managed by modifying the css classes on the wrapper `div`s of each module.
 
 ### Landing page
-The landing page displays information about the case study such as the name of the case study, the `object_id` ('Case #'), and the status (which is always 'Unsolved'). By clicking the next button, the landing page visibility is turned off with css and the visibility of the photographic evidence page is turned on.
+The landing page displays information about the case study such as the name of the case study, the `object_id` ('Case #'), and the status (which is always 'Unsolved'). 
 
 ### Photographic evidence page
-The photographic evidence page displays images collected from the failure site in a Mirador viewer. The viewer is only visible if the photographic evidence page is the current page and a manifest is associated with the case study at the given `object_id`. By clicking the next button, the photographic evidence page visibility is turned off with css and the visibility of the background evidence page is turned on.
+The photographic evidence page displays images collected from the failure site in a Mirador viewer. The viewer is only visible if the photographic evidence page is the current page and a manifest is associated with the case study at the given `object_id`. 
 
 ### Background evidence page
 The background evidence page displays images that provide background information for the failure in a Mirador viewer and selected record data. The viewer is only visible if the background evidence page is the current page and a manifest is associated with the case study at the given `object_id`. The record data to be displayed is controlled in the `field_visibility` table of the database. 
