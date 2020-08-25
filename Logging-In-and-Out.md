@@ -7,6 +7,5 @@ The  authorization is completed in `Login.component.js` and on the `login` route
 If the connection to the endpoint is not successful, an error will be thrown. If the connection to the endpoint is successful but the username and/or password are not correct, an error message will be displayed to the user.
 
 ### How to log out
-Once the settings page is reached, the user is automatically logged out by updating `auth.js` after 15 minutes or when the user clicks on the `Log Out` button, whichever occurs first. After 15 minutes, clicking on a toggle button will not alter visibility but redirect the user to the login page.
 
-
+Once the user is logged in, authorization is granted until the user logs out or for 15 minutes, whichever occurs sooner. After 15 minutes, clicking on a toggle button will not alter visibility but redirect the user to the login page. The user is automatically logged out by updating `auth.js` on a timeout set when the user logged in. 
