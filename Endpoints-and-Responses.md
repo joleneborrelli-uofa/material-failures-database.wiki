@@ -86,9 +86,7 @@ None
             path      : <String>,
             name      : <String>
         },
-        {
-            ....
-        }
+        ....
     ]
 }
 ````
@@ -148,9 +146,7 @@ None
             record    : <String>,
             path      : <String>
         },
-        {
-            ....
-        }
+        ....
     ]
 }
 ````
