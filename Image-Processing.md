@@ -3,7 +3,7 @@ The material failures database is designed to be visually oriented and therefore
 
 The viewer used in the application is the [Mirador](https://github.com/ProjectMirador/mirador) viewer. The Mirador GitHub page contains a wiki with valuable information about set up, troubleshooting and stylizing. Other viewers have been experimented with, such as the [Universal Viewer](https://universalviewer.io/). However, Mirador was ultimately selected due to its lack of bugginess and superior features.
 
-The images are delivered to the Mirador viewer using the International Image Interoperability Framework (IIIF). To read more about the IIIF and how it's standards are used in this application, please visit the [IIIF Standards and Use wiki page](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/IIIF-Standards-and-Use).
+The images are displayable in the Mirador viewer through the creation of manifests which follow the standards of the International Image Interoperability Framework (IIIF). To read more about the IIIF and how it's standards are used in this application, please visit the [IIIF Standards and Use wiki page](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/IIIF-Standards-and-Use).
 
 # Processing
 Images are processed using a script written by [Peter Binkley](https://github.com/pbinkley) at the [Digital Scholarship Centre](https://library.ualberta.ca/locations/dsc) in the Cameron Library at the University of Alberta. Note that for images to be processed, they must be 4096px in width or height and smaller.
