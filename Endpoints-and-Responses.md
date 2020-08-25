@@ -80,7 +80,7 @@ None
     data : 
     [ 
         {
-            object_id : <Integer>
+            object_id : <Integer>,
             case_study: <String>,
             record    : <String>,
             path      : <String>,
@@ -141,7 +141,7 @@ None
     data : 
     [ 
         {
-            object_id : <Integer>
+            object_id : <Integer>,
             case_study: <String>,
             record    : <String>,
             path      : <String>
@@ -269,13 +269,16 @@ None
             manifest  : 
             [
                 {
-                    (field name) : <String>
-                }
+                    (field name) : <String>,
+                    ...
+                },
+                ...
             ],
             conclusion :
             [
                 {
-                    (field name) : <String>
+                    (field name) : <String>,
+                    ...
                 }
             ],
             fault_tree : 
@@ -401,8 +404,10 @@ None
             manifest  : 
             [
                 {
-                    (field name) : <String>
-                }
+                    (field name) : <String>,
+                    ...
+                },
+                ...
             ]
         }
     ]
