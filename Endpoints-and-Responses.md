@@ -1,6 +1,6 @@
 ### api/login
 
-#### POST
+#### _POST_
 
 ##### Parameters
 ````
@@ -54,9 +54,11 @@
 }
 ```` 
 
+***
+
 ### api/settings
 
-#### GET
+#### _GET_
 
 ##### Parameters
 None
@@ -91,7 +93,7 @@ None
 }
 ````
 
-#### POST
+#### _POST_
 
 ##### Parameters
 ````
@@ -116,9 +118,12 @@ None
 * If no error in response:
 None
 
+
+***
+
 ### api/display
 
-#### GET
+#### _GET_
 
 ##### Parameters
 None
@@ -151,9 +156,11 @@ None
 }
 ````
 
+***
+
 ### api/record
 
-#### GET
+#### _GET_
 
 ##### Parameters
 ````
@@ -290,9 +297,11 @@ None
 }
 ````
 
+***
+
 ### api/study
 
-#### GET
+#### _GET_
 
 ##### Parameters
 ````
@@ -414,9 +423,11 @@ None
 }
 ````
 
+***
+
 ### api/visibility/prompt
 
-#### GET
+#### _GET_
 
 ##### Parameters
 ````
@@ -475,9 +486,13 @@ None
     ]
 }
 ````
+
+***
+
 ### api/visibility/field
 
-#### GET
+#### _GET_
+
 ##### Parameters
 ````
 { 
