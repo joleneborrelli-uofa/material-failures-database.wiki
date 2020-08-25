@@ -43,7 +43,7 @@ The photographic evidence page displays images collected from the failure site i
 The background evidence page displays images that provide background information for the failure in a Mirador viewer and selected record data. The viewer is only visible if the background evidence page is the current page and a manifest is associated with the case study at the given `object_id`. The visibility of fields in the record is controlled by the `field_visibility` table of the database. 
 
 ### Case study page
-The case study page displays prompts in object, material, processing, environment and use modules. The prompt visibility is controlled in the `prompt_visibility` table of the database. 
+The case study page displays prompts in object, material, processing, environment and use modules. The prompt visibility is controlled by the `prompt_visibility` table of the database. 
 
 #### Generic prompts
 Generic prompts are contained in the `caseStudy.constants.js` file and can be overwritten. To overwrite a generic prompt, find the key in the `prompt` object of the `caseStudy.constants.js` file. Enter this key in the database's `overwrite_prompt` table associated with the module. For example, to overwrite the `ambient` prompt in the environment module, enter `ambient` in the `environment_overwrite_prompt` table's `overwrite_prompt_key` field for the given `object_id`. The `overwrite_prompt_value` will be the prompt that overwrites the generic one.
