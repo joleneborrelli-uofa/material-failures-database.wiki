@@ -1,4 +1,4 @@
-The International Image Interoperability Framework (IIIF) are standards that allow for the organization and presentation of digitized collections. The IIIF was first conceived as a way for museums and libraries to archive artwork and books to display them digitally. 
+The International Image Interoperability Framework (IIIF) are standards that allow for the organization and presentation of digitized collections. The IIIF was first conceived as a way for museums and libraries to archive artwork and books for digital display. 
 
 The IIIF operates around the concept of a manifest. The manifest contains metadata about a collection, such as its title, author, date of publication, annotations etc. It also contains [JSON](https://www.json.org/json-en.html) objects which describe each item in a collection including its file location, display parameters, id, format and more. The manifest object is used by a viewing application to display the images in a collection as well as to manage which tiled sections of the image to show on zoom in, out and while panning. 
 
