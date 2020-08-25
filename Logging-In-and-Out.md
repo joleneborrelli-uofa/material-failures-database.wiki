@@ -8,4 +8,4 @@ If the connection to the endpoint is not successful, an error will be thrown. If
 
 ### How to log out
 
-Once the user is logged in, authorization is granted until the user logs out or for 15 minutes, whichever occurs sooner. After 15 minutes, clicking on a toggle button will not alter visibility but redirect the user to the login page. The user is automatically logged out by updating `auth.js` on a timeout set when the user logged in. 
+Once the user is logged in, authorization is granted until the user logs out by clicking on the `Log Out` button on the settings page or after 15 minutes have elapsed, whichever occurs sooner. After 15 minutes, clicking on a toggle button will not alter visibility but redirect the user to the login page. The user's authorization status is updated in `auth.js` by a timeout callback set when the user logged in. 
