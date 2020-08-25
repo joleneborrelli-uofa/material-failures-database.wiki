@@ -14,10 +14,10 @@ Passwords are hashed and encoded with a SHA256 base64 hash using  the [crypto](h
 1. Choose a new username
 2. Open the `settings` table in the database
 3. Replace the old username with the new username in the `username` column
-4. Complete steps 6 and 7 in [How to set a username and password](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/_new#how-to-set-a-username-and-password)
+4. Complete steps 6 and 7 in [How to set a username and password](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Password-Encryption-and-Setting#how-to-set-a-username-and-password)
 
 ### How to update a password
 1. Choose a new password
 2. Hash and encode the password with a SHA256 base64 hash
 3. Replace the old password with the new password in the `password` column
-4. Complete steps 6 and 7 in [How to set a username and password](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/_new#how-to-set-a-username-and-password)
+4. Complete steps 6 and 7 in [How to set a username and password](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Password-Encryption-and-Setting#how-to-set-a-username-and-password)
