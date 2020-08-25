@@ -40,7 +40,7 @@ The landing page displays information about the case study such as the name of t
 The photographic evidence page displays images collected from the failure site in a Mirador viewer. The viewer is only visible if the photographic evidence page is the current page and a manifest is associated with the case study at the given `object_id`. 
 
 ### Background evidence page
-The background evidence page displays images that provide background information for the failure in a Mirador viewer and selected record data. The viewer is only visible if the background evidence page is the current page and a manifest is associated with the case study at the given `object_id`. The record data to be displayed is controlled in the `field_visibility` table of the database. 
+The background evidence page displays images that provide background information for the failure in a Mirador viewer and selected record data. The viewer is only visible if the background evidence page is the current page and a manifest is associated with the case study at the given `object_id`. The visibility of fields in the record data is controlled by the `field_visibility` table of the database. 
 
 ### Case study page
 The case study page displays prompts in object, material, processing, environment and use modules. The prompt visibility is controlled in the `prompt_visibility` table of the database. 
