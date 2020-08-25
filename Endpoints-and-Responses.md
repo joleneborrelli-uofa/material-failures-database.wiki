@@ -83,7 +83,8 @@ None
             object_id : <Integer>
             case_study: <String>,
             record    : <String>,
-            path      : <String>
+            path      : <String>,
+            name      : <String>
         },
         {
             ....
@@ -116,17 +117,290 @@ None
 ```` 
 * If no error in response:
 None
+
 ### api/display
 
 #### GET
+
+##### Parameters
+None
+
+##### Call
+`axios.get( '/api/display' )`
+
+* If error in response:
+````             
+{ 
+    data : 
+    {
+        message: Error in display table response: <Error> 
+    }
+}
+```` 
+* If no error in response:
+````
+{
+    data : 
+    [ 
+        {
+            object_id : <Integer>
+            case_study: <String>,
+            record    : <String>,
+            path      : <String>
+        },
+        {
+            ....
+        }
+    ]
+}
+````
 
 ### api/record
 
 #### GET
 
+##### Parameters
+````
+{ 
+    params: 
+    { 
+        id : /[0-9]+/
+    } 
+} 
+````
+##### Call
+`axios.get( 'api/record', { params : { id : <String> } } )`
+
+##### Response
+* If error in response:
+````             
+{ 
+    data : 
+    {
+        message: Error in record tables response: <Error> 
+    }
+}
+```` 
+* If no error in response: (Empty objects and arrays, and keys without values will be removed from the response)
+````
+{
+    data : 
+    [ 
+        {
+            object : 
+            {
+                object_id : <Integer>
+                name      : <String>
+            }, 
+            material    : 
+            {
+                (field name) : 
+                [
+                    <String>,
+                    ...
+                ],
+
+                (field name) : 
+                {
+                    (field name) : <String>,
+                    ...
+                },
+                ....
+            }, 
+            processing : 
+            {
+                (field name) : 
+                [
+                    <String>,
+                    ...
+                ],
+
+                (field name) : 
+                {
+                    (field name) : <String>,
+                    ...
+                },
+                ....
+            },  
+            environment : 
+            {
+                (field name) : 
+                [
+                    <String>,
+                    ...
+                ],
+
+                (field name) : 
+                {
+                    (field name) : <String>,
+                    ...
+                },
+                ....
+            },  
+            use : 
+            {
+                (field name) : 
+                [
+                    <String>,
+                    ...
+                ],
+
+                (field name) : 
+                {
+                    (field name) : <String>,
+                    ...
+                },
+                ....
+            }, 
+            reference : 
+            [
+                <String>,
+                ...
+            ],
+            manifest  : 
+            [
+                {
+                    (field name) : <String>
+                }
+            ],
+            conclusion :
+            [
+                {
+                    (field name) : <String>
+                }
+            ],
+            fault_tree : 
+            [
+                <String>
+            ]
+        }
+    ]
+}
+````
+
 ### api/study
 
 #### GET
+
+##### Parameters
+````
+{ 
+    params: 
+    { 
+        id            : /[0-9]+/,
+        visibleTables : 
+    } 
+} 
+````
+##### Call
+`axios.get( 'api/study', { params : { id : <String>, visibleTables : <Object> } } )`
+
+##### Response
+* If error in response:
+````             
+{ 
+    data : 
+    {
+        message: Error in record tables response: <Error> 
+    }
+}
+```` 
+* If no error in response: (Empty objects and arrays, and keys without values will be removed from the response)
+````
+{
+    data : 
+    [ 
+        {
+            object : 
+            {
+                object_id : <Integer>
+                name      : <String>
+            }, 
+            material    : 
+            {
+                (field name) : 
+                [
+                    <String>,
+                    ...
+                ],
+
+                (field name) : 
+                {
+                    (field name) : <String>,
+                    ...
+                },
+                ....
+            }, 
+            processing : 
+            {
+                (field name) : 
+                [
+                    <String>,
+                    ...
+                ],
+
+                (field name) : 
+                {
+                    (field name) : <String>,
+                    ...
+                },
+                ....
+            },  
+            environment : 
+            {
+                (field name) : 
+                [
+                    <String>,
+                    ...
+                ],
+
+                (field name) : 
+                {
+                    (field name) : <String>,
+                    ...
+                },
+                ....
+            },  
+            use : 
+            {
+                (field name) : 
+                [
+                    <String>,
+                    ...
+                ],
+
+                (field name) : 
+                {
+                    (field name) : <String>,
+                    ...
+                },
+                ....
+            }, 
+            reference : 
+            [
+                <String>,
+                ...
+            ],
+            manifest  : 
+            [
+                {
+                    (field name) : <String>
+                }
+            ],
+            conclusion :
+            [
+                {
+                    (field name) : <String>
+                }
+            ],
+            fault_tree : 
+            [
+                <String>
+            ]
+        }
+    ]
+}
+````
 
 ### api/visibility/prompt
 
