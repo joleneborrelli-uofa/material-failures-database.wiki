@@ -23,7 +23,7 @@ The database in one of the above modes.
 
 ##### Parameters
 * sql       : the SQL query
-* tableName : the name of the table being queried
+* tablename : the name of the table being queried
 
 ##### Function
 Executes an all query, where the first row that satisfies the query is returned.
@@ -41,7 +41,7 @@ Executes an all query, where the first row that satisfies the query is returned.
 
 ##### Parameters
 * sql       : the SQL query
-* tableName : the name of the table being queried
+* tablename : the name of the table being queried
 
 ##### Function
 Executes an all query, where all rows that satisfy the query are returned.
@@ -63,7 +63,7 @@ Executes an all query, where all rows that satisfy the query are returned.
 
 ##### Parameters
 * sql       : the SQL query
-* tableName : the name of the table being queried
+* tablename : the name of the table being queried
 
 ##### Function
 Updates a field in a table, according to the sql query.
