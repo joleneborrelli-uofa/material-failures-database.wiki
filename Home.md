@@ -10,7 +10,7 @@
 
 ### API 
 * [Endpoint Responses](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Endpoint-Responses)
-* Database Functions and Responses
+* [Database Functions](https://github.com/joleneborrelli-uofa/material-failures-database/wiki/Database-Functions)
 
 ### Images
 
