@@ -189,8 +189,21 @@ None
         {
             object : 
             {
-                object_id : <Integer>
-                name      : <String>
+                object_id : <Integer>,
+                name      : <String>,
+
+                (field name) : 
+                [
+                    <String>,
+                    ...
+                ],
+
+                (field name) : 
+                {
+                    (field name) : <String>,
+                    ...
+                },
+                ....
             }, 
             material    : 
             {
@@ -288,12 +301,12 @@ None
     params: 
     { 
         id            : /[0-9]+/,
-        visibleTables : 
+        visibleTables : [ /.*/, ...]
     } 
 } 
 ````
 ##### Call
-`axios.get( 'api/study', { params : { id : <String>, visibleTables : <Object> } } )`
+`axios.get( 'api/study', { params : { id : <String>, visibleTables : <Array of Strings> } } )`
 
 ##### Response
 * If error in response:
@@ -301,7 +314,7 @@ None
 { 
     data : 
     {
-        message: Error in record tables response: <Error> 
+        message: Error in case study tables response: <Error> 
     }
 }
 ```` 
@@ -313,8 +326,21 @@ None
         {
             object : 
             {
-                object_id : <Integer>
-                name      : <String>
+                object_id : <Integer>,
+                name      : <String>,
+
+                (field name) : 
+                [
+                    <String>,
+                    ...
+                ],
+
+                (field name) : 
+                {
+                    (field name) : <String>,
+                    ...
+                },
+                ....
             }, 
             material    : 
             {
@@ -376,26 +402,11 @@ None
                 },
                 ....
             }, 
-            reference : 
-            [
-                <String>,
-                ...
-            ],
             manifest  : 
             [
                 {
                     (field name) : <String>
                 }
-            ],
-            conclusion :
-            [
-                {
-                    (field name) : <String>
-                }
-            ],
-            fault_tree : 
-            [
-                <String>
             ]
         }
     ]
@@ -406,6 +417,95 @@ None
 
 #### GET
 
+##### Parameters
+````
+{ 
+    params: 
+    { 
+        id : /[0-9]+/
+    } 
+} 
+````
+##### Call
+`axios.get( '/api/visibility/prompt', { params : { id : <String> } } )`
+
+##### Response
+* If error in response:
+````             
+{ 
+    data : 
+    {
+        message: Error in prompt visibility table response: <Error> 
+    }
+}
+```` 
+* If no error in response: 
+````
+{
+    data : 
+    [ 
+        {
+            object : 
+            {
+                (field name) : ['on'|'off'],
+                ....
+            }, 
+            material : 
+            {
+                (field name) : ['on'|'off'],
+                ....
+            }, 
+            processing : 
+            {
+                (field name) : ['on'|'off'],
+                ....
+            }, 
+            environment : 
+            {
+                (field name) : ['on'|'off'],
+                ....
+            },  
+            use : 
+            {
+                (field name) : ['on'|'off'],
+                ....
+            }
+        }
+    ]
+}
+````
 ### api/visibility/field
 
 #### GET
+##### Parameters
+````
+{ 
+    params: 
+    { 
+        id : /[0-9]+/
+    } 
+} 
+````
+##### Call
+`axios.get( '/api/visibility/field', { params : { id : <String> } } )`
+
+##### Response
+* If error in response:
+````             
+{ 
+    data : 
+    {
+        message: Error in field visibility table response: <Error> 
+    }
+}
+```` 
+* If no error in response: 
+````
+{
+    data : 
+    [ 
+        <String>,
+        ...  
+    ]
+}
+````
