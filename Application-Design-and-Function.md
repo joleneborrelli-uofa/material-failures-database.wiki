@@ -6,7 +6,8 @@ The target users are engineering students, industrial designers, academics, prof
 
 ### What is the goal of the application?
 The application aims to develop the foundational knowledge of its users in the classification of damage and interpretation of failure. One outcome is to generate critical thinking around failure. It is anticipated that, in the long-term, users will gain a better understanding of how certain materials fail and the insight to design against it. 
-### How is the goal of the application achieved?
+
+### How does the application work?
 The user interacts with objects in the database through a record or case study mode. 
 
 The record mode presents data about an object much like an encyclopedic entry and contains basic information, images, failure analysis, conclusions and references. 
