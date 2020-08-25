@@ -31,7 +31,7 @@ The case study component is stateful and produces a static page that has various
 * Background evidence page
 * Case study page
 
-The case study component tracks the visibility of each of the modules through the state's `currentPage` variable given whether the `Next` or `Previous` button was clicked. 
+The case study component tracks the visibility of each of the modules through the state's `currentPage` variable, depending on whether the `Next` or `Previous` button was clicked. 
 
 ### Landing page
 The landing page displays information about the case study such as the name of the case study, the `object_id` ('Case #'), and the status (which is always 'Unsolved'). By clicking the next button, the landing page visibility is turned off with css and the visibility of the photographic evidence page is turned on.
