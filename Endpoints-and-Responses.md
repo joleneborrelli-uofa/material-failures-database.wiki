@@ -5,8 +5,8 @@
 ##### Parameters
 ````
 {
-    username : <String>,
-    password : <String>
+    username : /.*/,
+    password : /.*/
 }
 ````
 
@@ -65,6 +65,16 @@ None
 `axios.get( '/api/settings' )`
 
 ##### Response
+* If error in response:
+````             
+{ 
+    data : 
+    {
+        message: Error in settings response: <Error> 
+    }
+}
+```` 
+* If no error in response:
 ````
 {
     data : 
@@ -87,15 +97,25 @@ None
 ##### Parameters
 ````
 {
-    fieldString  : <String>    = 'on'|'off',
-    objectString : 'object_id' = <String>
+    fieldString  : /['record'|'case_study'] = ['on'|'off']/,
+    objectString : /'object_id' = [0-9]+/
 }
 ````
 ##### Call
 `axios.post( 'api/settings', { fieldString : <String>, objectString : <String> } )`
 
 ##### Response
-
+* If error in response:
+````             
+{ 
+    data : 
+    {
+        message: Error in toggle response: <Error> 
+    }
+}
+```` 
+* If no error in response:
+None
 ### api/display
 
 #### GET
