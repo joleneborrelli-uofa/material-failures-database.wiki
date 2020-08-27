@@ -17,10 +17,7 @@
 * If error in response:
 ````             
 { 
-    data : 
-    {
-        message: Error in login response: <Error> 
-    }
+    data : `GET /api/login error, <Error>`
 }
 ```` 
 
@@ -70,10 +67,7 @@ None
 * If error in response:
 ````             
 { 
-    data : 
-    {
-        message: Error in settings response: <Error> 
-    }
+    data : `GET /api/settings error, <Error>`
 }
 ```` 
 * If no error in response:
@@ -109,10 +103,7 @@ None
 * If error in response:
 ````             
 { 
-    data : 
-    {
-        message: Error in toggle response: <Error> 
-    }
+    data : `POST /api/settings error, <Error>`
 }
 ```` 
 * If no error in response:
@@ -134,10 +125,7 @@ None
 * If error in response:
 ````             
 { 
-    data : 
-    {
-        message: Error in display table response: <Error> 
-    }
+    data : `GET /api/display error, <Error>`
 }
 ```` 
 * If no error in response:
@@ -178,10 +166,7 @@ None
 * If error in response:
 ````             
 { 
-    data : 
-    {
-        message: Error in record tables response: <Error> 
-    }
+    data : `GET /api/record error, <Error>`
 }
 ```` 
 * If no error in response: (Empty objects and arrays, and keys without values will be removed from the response)
@@ -320,10 +305,7 @@ None
 * If error in response:
 ````             
 { 
-    data : 
-    {
-        message: Error in case study tables response: <Error> 
-    }
+    data : `GET /api/study error, <Error>`
 }
 ```` 
 * If no error in response: (Empty objects and arrays, and keys without values will be removed from the response)
@@ -445,10 +427,7 @@ None
 * If error in response:
 ````             
 { 
-    data : 
-    {
-        message: Error in prompt visibility table response: <Error> 
-    }
+    data : `GET /api/visibility/prompt error, <Error>`
 }
 ```` 
 * If no error in response: 
@@ -509,10 +488,7 @@ None
 * If error in response:
 ````             
 { 
-    data : 
-    {
-        message: Error in field visibility table response: <Error> 
-    }
+    data : `GET /api/visibility/field error, <Error>`
 }
 ```` 
 * If no error in response: 
